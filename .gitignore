@@ -1,0 +1,16 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/Desktop Tic-Tac-Toe/*
+!/Desktop Tic-Tac-Toe/task/
+/Desktop Tic-Tac-Toe/task/*
+!/Desktop Tic-Tac-Toe/task/src
